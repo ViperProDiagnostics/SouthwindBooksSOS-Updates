@@ -1,0 +1,14 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.10",
+  "notes": [
+    "Reconciliation: several statements at once show one line (N statements read · N companies filled in) with Show details",
+    "Reconciliation: original statement note back, without the 'match the statement's totals' sentence; statement problems still go to IT",
+    "Reconciliation: a short Uploaded line under the drop box (each statement and the company it went to)"
+  ],
+  "date": "2026-12-29T20:14:52.668Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.10/web.zip",
+  "sha256": "b077f0e64c7a0aacf4d763ebf91726c8c31aa0b1760af2c7f6db2acbf42bbba1",
+  "size": 535610
+}
