@@ -1,0 +1,13 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.18",
+  "notes": [
+    "Reconciliation bank column: 'Not counting a $500.00 transfer' instead of 'Statement $X, less $Y transfer'",
+    "Companies: Sounds of Service shown above the list as the parent company with Overview (every company's income, expenses, net and sales tax), Profile and Taxes"
+  ],
+  "date": "2026-12-29T22:18:16.934Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.18/web.zip",
+  "sha256": "24157a8e09d6962980036660714851d1c154de650207d1546aacacd227beb29e",
+  "size": 578139
+}
