@@ -1,12 +1,13 @@
 {
   "product": "Southwind Books SOS",
   "installId": "",
-  "version": "2026.12.29.17",
+  "version": "2026.12.29.18",
   "notes": [
-    "Taxes: one bill per tax office and period paid by Sounds of Service, adding up every company that files with it, each company's share listed under it; Mark paid covers all of them"
+    "Reconciliation bank column: 'Not counting a $500.00 transfer' instead of 'Statement $X, less $Y transfer'",
+    "Companies: Sounds of Service shown above the list as the parent company with Overview (every company's income, expenses, net and sales tax), Profile and Taxes"
   ],
-  "date": "2026-12-29T22:10:28.625Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.17/web.zip",
-  "sha256": "6d0a40034214257a7c662f959d8732d3c464438809127c2c2527711355ca4c9a",
-  "size": 576708
+  "date": "2026-12-29T22:18:19.235Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.18/web.zip",
+  "sha256": "24157a8e09d6962980036660714851d1c154de650207d1546aacacd227beb29e",
+  "size": 578139
 }
