@@ -1,0 +1,13 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.07",
+  "notes": [
+    "Reconciliation: column sliders removed",
+    "Day window: when a day doesn't match the bank, a box at the top explains it (bank deposit, the days it covers, how much more or less, and which day's amount equals the difference) and that kind's tran"
+  ],
+  "date": "2026-12-29T19:55:07.292Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.07/web.zip",
+  "sha256": "044edc87ea49d77d79122aeeb08faac13b6c6231aee13dcbed2ea3ba54e782b1",
+  "size": 533992
+}
