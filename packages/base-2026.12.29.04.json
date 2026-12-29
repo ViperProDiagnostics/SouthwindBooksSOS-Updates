@@ -1,0 +1,12 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.04",
+  "notes": [
+    "For now, Owner and Accounting & Bookkeeping open without a password (OFFICE_PASSWORDS = false in src/recon.js turns the sign-in windows back on)"
+  ],
+  "date": "2026-12-29T19:12:36.275Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.04/web.zip",
+  "sha256": "19acfda086e83113e6edbc77be9537f71983b4eb8595456947a0a237d01eb067",
+  "size": 527099
+}
