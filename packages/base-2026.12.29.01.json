@@ -1,0 +1,12 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.01",
+  "notes": [
+    "Record deposits and Record expenses moved from the business portal to Accounting & Bookkeeping (same pages, with a Company list); bookkeeping menus: File, View (same as the side menu), Reports, Help;"
+  ],
+  "date": "2026-12-29T17:48:09.932Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.01/web.zip",
+  "sha256": "5f57a7d1c67f6d875c3b1778988e79c0b0793632eae4819f6ee291b969325f3b",
+  "size": 518829
+}
