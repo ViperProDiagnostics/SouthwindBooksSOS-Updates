@@ -1,12 +1,12 @@
 {
   "product": "Southwind Books SOS",
   "installId": "",
-  "version": "2026.12.29.14",
+  "version": "2026.12.29.15",
   "notes": [
-    "Company Profile opens on Overview: all the business information from the setup in one page, with Change per section, Print and Download PDF"
+    "Create invoice: companies with more than one tax get a Tax choice (both/all, each tax, or no tax); remembered per company"
   ],
-  "date": "2026-12-29T21:40:07.500Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.14/web.zip",
-  "sha256": "0606d618555dbaf966ff6e15f17946a32160b2edfc130b5449f4e67ca166a2d3",
-  "size": 571945
+  "date": "2026-12-29T21:44:15.871Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.15/web.zip",
+  "sha256": "3c8ad8107725b22dc351fddcdf7a9747f675e154a594040527a32b8cc8b3b73b",
+  "size": 572400
 }
