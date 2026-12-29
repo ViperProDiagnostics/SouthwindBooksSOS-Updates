@@ -1,0 +1,16 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.11",
+  "notes": [
+    "Create invoice replaces Record deposits: invoice layout with company, date deposited, payment type, deposited-to account, lines (For + amount deposited), subtotal/tax/total; Save and record another /",
+    "Card deposits must match the bank to the penny: remove the 10% card fee leeway and card fee expenses; sample bank file and test updated",
+    "Reconciliation: remove the bottom footnote",
+    "Mismatch warning: remove the 'Closing locks it' sentence",
+    "Statements match every company added in the Owner portal: any of its bank accounts, names with or without LLC/Inc/The/DBA"
+  ],
+  "date": "2026-12-29T20:50:34.558Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.11/web.zip",
+  "sha256": "a7e727601b1eb68396a8ac8047d7c0e75e3fa66629bcb19db0ffbde9221a21f5",
+  "size": 540359
+}
