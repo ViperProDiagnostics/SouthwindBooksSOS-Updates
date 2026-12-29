@@ -1,0 +1,14 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.06",
+  "notes": [
+    "View deposits: Day / Recorded / In the bank / Result in plain words (a date only when it differs from the day), quiet days left out; a day opened from it has Back to the month",
+    "Reconciliation: a company that doesn't match shows Fix deposits (never Reconciled); Close warns when anything doesn't match and lists it; View deposits unchanged with a statement, and with a typed ban",
+    "Reconciliation: column resize bars are dark grey and sit on the left of each heading"
+  ],
+  "date": "2026-12-29T19:41:31.178Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.06/web.zip",
+  "sha256": "346aa6d20265166352d41fea87deb60d516aec61dd923fb95d56dce986a98ea0",
+  "size": 533322
+}
