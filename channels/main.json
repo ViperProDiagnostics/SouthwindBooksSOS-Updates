@@ -1,16 +1,15 @@
 {
   "product": "Southwind Books SOS",
   "installId": "",
-  "version": "2026.12.29.11",
+  "version": "2026.12.29.12",
   "notes": [
-    "Create invoice replaces Record deposits: invoice layout with company, date deposited, payment type, deposited-to account, lines (For + amount deposited), subtotal/tax/total; Save and record another /",
-    "Card deposits must match the bank to the penny: remove the 10% card fee leeway and card fee expenses; sample bank file and test updated",
-    "Reconciliation: remove the bottom footnote",
-    "Mismatch warning: remove the 'Closing locks it' sentence",
-    "Statements match every company added in the Owner portal: any of its bank accounts, names with or without LLC/Inc/The/DBA"
+    "SOS Storage of Marathon added as a company; invoice Customer box (type to search, import SOS Storage's Customers CSV, quick add a new name)",
+    "Accounting & Bookkeeping opens on Create invoice",
+    "Create invoice: Deposited to is the company's bank account on file in the Owner portal (shown, not chosen); a choice only if it has several, main account first",
+    "Sample sales tax 7.5% (was 8.75%); saved data moved over once, open months re-split"
   ],
-  "date": "2026-12-29T20:50:37.065Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.11/web.zip",
-  "sha256": "a7e727601b1eb68396a8ac8047d7c0e75e3fa66629bcb19db0ffbde9221a21f5",
-  "size": 540359
+  "date": "2026-12-29T21:08:42.440Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.12/web.zip",
+  "sha256": "2e82ff46c1d0b384294e4fff4d8b82bac6e0f741c75bad2feb712e349f600802",
+  "size": 557815
 }
