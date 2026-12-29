@@ -1,0 +1,12 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.14",
+  "notes": [
+    "Company Profile opens on Overview: all the business information from the setup in one page, with Change per section, Print and Download PDF"
+  ],
+  "date": "2026-12-29T21:40:05.105Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.14/web.zip",
+  "sha256": "0606d618555dbaf966ff6e15f17946a32160b2edfc130b5449f4e67ca166a2d3",
+  "size": 571945
+}
