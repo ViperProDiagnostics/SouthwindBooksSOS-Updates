@@ -1,13 +1,13 @@
 {
   "product": "Southwind Books SOS",
   "installId": "",
-  "version": "2026.12.29.07",
+  "version": "2026.12.29.08",
   "notes": [
-    "Reconciliation: column sliders removed",
-    "Day window: when a day doesn't match the bank, a box at the top explains it (bank deposit, the days it covers, how much more or less, and which day's amount equals the difference) and that kind's tran"
+    "Fix deposits opens the days that don't match: a tab per date (green check once fixed), Record and fix next / Record and finish",
+    "Day window: the mismatch box is a short title and two numbers (bank, you recorded), plus a one-line likely cause"
   ],
-  "date": "2026-12-29T19:55:09.707Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.07/web.zip",
-  "sha256": "044edc87ea49d77d79122aeeb08faac13b6c6231aee13dcbed2ea3ba54e782b1",
-  "size": 533992
+  "date": "2026-12-29T20:04:34.123Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.08/web.zip",
+  "sha256": "84b3be38540214585c375094614c839710ebd01625400dd5f194c31da41c89db",
+  "size": 534727
 }
