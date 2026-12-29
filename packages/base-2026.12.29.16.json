@@ -1,0 +1,12 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.16",
+  "notes": [
+    "Taxes page (bottom of the side menu): returns to pay by company and agency, built from each company's own taxes and the tax in its recorded payments; due dates, late, Mark paid / Mark all paid with co"
+  ],
+  "date": "2026-12-29T22:06:21.836Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.16/web.zip",
+  "sha256": "833d1e3a5d17ed68a88f4d261c0c692b439417e51e2b2dbaf1938a9ef642d56f",
+  "size": 575993
+}
