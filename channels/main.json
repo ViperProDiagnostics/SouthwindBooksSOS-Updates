@@ -1,13 +1,15 @@
 {
   "product": "Southwind Books SOS",
   "installId": "",
-  "version": "2026.12.29.08",
+  "version": "2026.12.29.09",
   "notes": [
-    "Fix deposits opens the days that don't match: a tab per date (green check once fixed), Record and fix next / Record and finish",
-    "Day window: the mismatch box is a short title and two numbers (bank, you recorded), plus a one-line likely cause"
+    "Reconciliation: statement problems go to IT (Errors and reports), nothing is shown on the page",
+    "Reconciliation: no statement note unless a statement has a problem (couldn't be read, no matching company, or may be misread)",
+    "Statement note: says the PDF was read correctly instead of 'match', so it isn't mistaken for the reconciliation result",
+    "Reconciliation: the Bank statement column says when the statement's deposits include transfers or other money that isn't sales"
   ],
-  "date": "2026-12-29T20:04:34.123Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.08/web.zip",
-  "sha256": "84b3be38540214585c375094614c839710ebd01625400dd5f194c31da41c89db",
-  "size": 534727
+  "date": "2026-12-29T20:09:51.909Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.09/web.zip",
+  "sha256": "bf407d08e70d9313becbcbbe290b4aae45e98093637f37858639832f55dec0b5",
+  "size": 535273
 }
