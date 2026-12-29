@@ -1,12 +1,14 @@
 {
   "product": "Southwind Books SOS",
   "installId": "",
-  "version": "2026.12.29.04",
+  "version": "2026.12.29.05",
   "notes": [
-    "For now, Owner and Accounting & Bookkeeping open without a password (OFFICE_PASSWORDS = false in src/recon.js turns the sign-in windows back on)"
+    "Reconciliation: one Close [month] button at the bottom (reconciles and closes every company that matches) with Reopen beside it; rows show Closed / Reconciled / Ready / Fix deposits",
+    "Reconciliation: columns Company / Deposits / Bank statement / Difference (amount + Matches or Doesn't match), card fee column removed, columns resizable by dragging the heading edges (double-click res",
+    "Reconciliation: statement drop box (drag files in or click to choose) beside the month"
   ],
-  "date": "2026-12-29T19:12:39.283Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.04/web.zip",
-  "sha256": "19acfda086e83113e6edbc77be9537f71983b4eb8595456947a0a237d01eb067",
-  "size": 527099
+  "date": "2026-12-29T19:28:24.679Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.05/web.zip",
+  "sha256": "0b82714d9fa5fd0ae9788d46e9e48dc32c10be2718b5e8ec1e99fe399227d5d8",
+  "size": 529724
 }
