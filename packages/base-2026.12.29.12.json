@@ -1,0 +1,15 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.12",
+  "notes": [
+    "SOS Storage of Marathon added as a company; invoice Customer box (type to search, import SOS Storage's Customers CSV, quick add a new name)",
+    "Accounting & Bookkeeping opens on Create invoice",
+    "Create invoice: Deposited to is the company's bank account on file in the Owner portal (shown, not chosen); a choice only if it has several, main account first",
+    "Sample sales tax 7.5% (was 8.75%); saved data moved over once, open months re-split"
+  ],
+  "date": "2026-12-29T21:08:39.873Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.12/web.zip",
+  "sha256": "2e82ff46c1d0b384294e4fff4d8b82bac6e0f741c75bad2feb712e349f600802",
+  "size": 557815
+}
