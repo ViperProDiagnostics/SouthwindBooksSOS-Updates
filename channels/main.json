@@ -1,12 +1,12 @@
 {
   "product": "Southwind Books SOS",
   "installId": "",
-  "version": "2026.12.22.01",
+  "version": "2026.12.29.01",
   "notes": [
-    "Own books folder (C:\\ProgramData\\Southwind Books SOS) and own saved data, separate from SouthwindBooks"
+    "Record deposits and Record expenses moved from the business portal to Accounting & Bookkeeping (same pages, with a Company list); bookkeeping menus: File, View (same as the side menu), Reports, Help;"
   ],
-  "date": "2026-12-23T02:21:27.980Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.22.01/web.zip",
-  "sha256": "f14f40aef41c8f32fc39c67ceef2ef6d9ca9c2aad081b63457e4626011470858",
-  "size": 515317
+  "date": "2026-12-29T17:48:12.298Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.01/web.zip",
+  "sha256": "5f57a7d1c67f6d875c3b1778988e79c0b0793632eae4819f6ee291b969325f3b",
+  "size": 518829
 }
