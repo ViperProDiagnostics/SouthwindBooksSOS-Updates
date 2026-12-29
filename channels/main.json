@@ -1,15 +1,14 @@
 {
   "product": "Southwind Books SOS",
   "installId": "",
-  "version": "2026.12.29.09",
+  "version": "2026.12.29.10",
   "notes": [
-    "Reconciliation: statement problems go to IT (Errors and reports), nothing is shown on the page",
-    "Reconciliation: no statement note unless a statement has a problem (couldn't be read, no matching company, or may be misread)",
-    "Statement note: says the PDF was read correctly instead of 'match', so it isn't mistaken for the reconciliation result",
-    "Reconciliation: the Bank statement column says when the statement's deposits include transfers or other money that isn't sales"
+    "Reconciliation: several statements at once show one line (N statements read · N companies filled in) with Show details",
+    "Reconciliation: original statement note back, without the 'match the statement's totals' sentence; statement problems still go to IT",
+    "Reconciliation: a short Uploaded line under the drop box (each statement and the company it went to)"
   ],
-  "date": "2026-12-29T20:09:51.909Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.09/web.zip",
-  "sha256": "bf407d08e70d9313becbcbbe290b4aae45e98093637f37858639832f55dec0b5",
-  "size": 535273
+  "date": "2026-12-29T20:14:54.921Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.10/web.zip",
+  "sha256": "b077f0e64c7a0aacf4d763ebf91726c8c31aa0b1760af2c7f6db2acbf42bbba1",
+  "size": 535610
 }
