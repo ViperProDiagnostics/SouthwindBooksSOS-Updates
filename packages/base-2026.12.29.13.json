@@ -1,0 +1,15 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.13",
+  "notes": [
+    "Companies menu in Accounting & Bookkeeping: slide-out company list, then each company's options (Profile = the Owner portal setup on the same record, Invoices, Customers, Payments, Deposits, Expenses,",
+    "Customer list: short drop-down under the box (about 7 names), filters as you type, scrolls with the mouse wheel, no scroll bar; arrows/Enter/Tab pick",
+    "Customers read 'Last, First' in alphabetical order: import, quick add, existing names moved over; typing 'First Last' still finds them",
+    "Customer import: uses the company name when a customer has no first/last name"
+  ],
+  "date": "2026-12-29T21:33:32.398Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.13/web.zip",
+  "sha256": "00fdd3b803b57227f1c7bb250ffb3ac2842c348db1d22eba0ccf171fa2d8c9a6",
+  "size": 568499
+}
