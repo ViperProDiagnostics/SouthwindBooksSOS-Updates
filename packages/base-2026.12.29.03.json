@@ -1,0 +1,14 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.03",
+  "notes": [
+    "Reconciliation: account number in mono, links in normal text",
+    "Reconciliation back to the one-table layout, cleaned up: every company in one table with recorded deposits, card fees, bank deposits (or typed), difference, and Finish / Fix deposits / Close / Reopen",
+    "Office opens without signing in; Owner and Accounting & Bookkeeping each have their own sign-in (owner login / bookkeeping login) and stay in their own area; Company Owner is now Owner"
+  ],
+  "date": "2026-12-29T19:00:02.201Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.03/web.zip",
+  "sha256": "41325f8737a88117ddc9ea1ea5534b584e10c3d230ec21ea59578d1b89272716",
+  "size": 526851
+}
