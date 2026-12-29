@@ -1,0 +1,12 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.19",
+  "notes": [
+    "Parent Overview: Taxes collected lists every tax with its total, and the company table shows all taxes"
+  ],
+  "date": "2026-12-29T22:49:46.198Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.19/web.zip",
+  "sha256": "9421dc7beea9873dfaa682f4e971777af04558ab9222118139baed51248b34d5",
+  "size": 578334
+}
