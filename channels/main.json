@@ -1,12 +1,13 @@
 {
   "product": "Southwind Books SOS",
   "installId": "",
-  "version": "2026.12.29.01",
+  "version": "2026.12.29.02",
   "notes": [
-    "Record deposits and Record expenses moved from the business portal to Accounting & Bookkeeping (same pages, with a Company list); bookkeeping menus: File, View (same as the side menu), Reports, Help;"
+    "Owner-only program: one-company Reconciliation (upload or type the bank total, compare, finish, close), Deposits summary replaces Close-outs, company-automation pages and wording removed, Add company",
+    "Office Record deposits: Company picker is the form's first field, listing every active company; sales tax worked out per tax and shared across each company's month so the month's tax is exact (no penn"
   ],
-  "date": "2026-12-29T17:48:12.298Z",
-  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.01/web.zip",
-  "sha256": "5f57a7d1c67f6d875c3b1778988e79c0b0793632eae4819f6ee291b969325f3b",
-  "size": 518829
+  "date": "2026-12-29T18:33:15.388Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.02/web.zip",
+  "sha256": "c6c4c29d426b2d966bbe6f85d7486b366d2eec1c9ccd92920a14fb47681a0d2f",
+  "size": 526451
 }
