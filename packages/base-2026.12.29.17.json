@@ -1,0 +1,12 @@
+{
+  "product": "Southwind Books SOS",
+  "line": "base",
+  "version": "2026.12.29.17",
+  "notes": [
+    "Taxes: one bill per tax office and period paid by Sounds of Service, adding up every company that files with it, each company's share listed under it; Mark paid covers all of them"
+  ],
+  "date": "2026-12-29T22:10:26.294Z",
+  "url": "https://raw.githubusercontent.com/ViperProDiagnostics/SouthwindBooksSOS-Updates/HEAD/files/base-2026.12.29.17/web.zip",
+  "sha256": "6d0a40034214257a7c662f959d8732d3c464438809127c2c2527711355ca4c9a",
+  "size": 576708
+}
